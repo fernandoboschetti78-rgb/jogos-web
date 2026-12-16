@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+#container {
+    width: 80%;
+    margin: 10px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #d8fdcd;
+}
+
+.container_text {
+    padding: 20px;
+    margin-left: 10px;
+}
+
+h1 {
+    margin-left: 10px;
+}
