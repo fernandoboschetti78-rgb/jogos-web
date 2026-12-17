@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <title>pedra papel e tesoura</title>
+    </head>
+    <body>
+        <h1 class="title">pedra papel ou tesoura</h1>
+        <div class="game-button">
+            <h2>escolha pedra papel ou tesoura</h2>
+            
+        <form action="/jokenpo" method="post">
+            <button class="buttons-game"  type="submit">pedra</button>
+            <button class="buttons-game"  type="submit">papel</button>
+            <button class="buttons-game"  type="submit">tesoura</button>
+        </form>
+        {% if win_message %}
+        <p class="win">{{win_message}}</p>
+        {% endif %}
+        {% if lose_message %}
+        <p class="lose">{{lose_message}}</p>
+        {% endif %}
+        {% if draw_message %}
+        <p class="draw">{{draw_message}}</p>
+        {% endif %}
+        </div>
+    </body>
+</html>
